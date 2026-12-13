@@ -10,7 +10,7 @@
   <a href="mailto:hanyuyuan6@gmail.com"><img src="assets/badge-email.svg" alt="Email: hanyuyuan6@gmail.com"></a>
 </p>
 
-An image is not always the most robust route to inference. I study reliable sensing under limited sampling and measurement noise, connecting optical measurement design, image reconstruction and direct inference from single-pixel measurements.
+An image is not always the most robust route to inference. I study how optical measurements become reliable spatial information under limited sampling and noise, from designing the measurements to mapping them into space, with or without forming an image.
 
 - **Now:** Time-domain diffuse optical tomography for 3D brain imaging; acquisition-aware single-pixel sensing on an optical bench; exploratory question answering from measurements with a frozen vision–language model.
 - **Long term:** help robots interpret the physical world from raw measurements and physical models.
@@ -21,7 +21,7 @@ I welcome research collaborations and internships that combine measurements and 
 
 <table width="100%">
   <tr>
-    <td width="50%" align="center"><a href="https://github.com/Hanyuyuan6/STSF-TPLS"><img src="assets/card-stsf-tpls-g4.webp" width="100%" alt="STSF-TPLS (arXiv 2026, PyTorch): Image-free sensing can be more robust to measurement noise than reconstructing an image first. Context: Single-pixel segmentation · clean training, noisy testing."></a><br><a href="https://github.com/Hanyuyuan6/STSF-TPLS"><strong>STSF-TPLS</strong></a><br><sub>Image-free sensing</sub></td>
+    <td width="50%" align="center"><a href="https://github.com/Hanyuyuan6/STSF-TPLS"><img src="assets/card-stsf-tpls-g4.webp" width="100%" alt="STSF-TPLS (arXiv 2026, PyTorch): As detector noise grows, inferring directly from single-pixel measurements overtakes reconstructing an image first; the measurement-to-space mapping explains why. Context: Single-pixel segmentation · clean training, noisy testing."></a><br><a href="https://github.com/Hanyuyuan6/STSF-TPLS"><strong>STSF-TPLS</strong></a><br><sub>Image-free sensing</sub></td>
     <td width="50%" align="center"><a href="https://github.com/Hanyuyuan6/remote-gpu-trainer"><img src="assets/card-remote-gpu-trainer-g4.webp" width="100%" alt="remote-gpu-trainer (Agent skill, Python): Open-source agent skill for Claude Code and Codex that runs, verifies and delivers GPU experiments."></a><br><a href="https://github.com/Hanyuyuan6/remote-gpu-trainer"><strong>remote-gpu-trainer</strong></a><br><sub>GPU experiment automation</sub></td>
   </tr>
   <tr>
