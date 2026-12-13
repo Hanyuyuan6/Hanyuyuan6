@@ -36,7 +36,7 @@ I welcome research collaborations and internships that combine measurements and 
 <summary><b>Papers and more code</b></summary>
 <br>
 
-- **The Lift Spectrum: How Measurement-to-Space Adaptivity Shapes Robustness in Image-Free Single-Pixel Sensing**, arXiv 2026 · [paper](https://arxiv.org/abs/2607.22077) · [code](https://github.com/Hanyuyuan6/STSF-TPLS)
+- **The Lift Spectrum: How Measurement-to-Space Mapping Shapes Noise Robustness in Single-Pixel Sensing**, arXiv 2026 · [paper](https://arxiv.org/abs/2607.22077) · [code](https://github.com/Hanyuyuan6/STSF-TPLS)
 - **Generalized sparse Hadamard single-pixel Imaging**, Optics Express 2025 · [paper](https://doi.org/10.1364/OE.576533) · [code](https://github.com/Hanyuyuan6/SHSI)
 - **Loop differential ghost imaging based on line pattern**, Optics Communications 2025 · [paper](https://doi.org/10.1016/j.optcom.2025.131589) · [code](https://github.com/Hanyuyuan6/LDGI)
 - All nine papers, with BibTeX: [hanyuyuan6.github.io/#publications](https://hanyuyuan6.github.io/#publications)
