@@ -1,9 +1,9 @@
-<a href="https://hanyuyuan6.github.io/"><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="assets/hero-m-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-still.webp"><source media="(max-width: 640px)" srcset="assets/hero-m.webp"><img src="assets/hero.webp" width="100%" alt="Yuyuan Han. Physics for the instrument, learning for the scene. The image is optional. Computational imaging and robust image-free sensing. PhD student, Xi'an Jiaotong University. Beside the text, simulated light spreads over the surface of a brain."></picture></a>
+<a href="https://hanyuyuan6.github.io/"><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="assets/hero-m-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-still.webp"><source media="(max-width: 640px)" srcset="assets/hero-m.webp"><img src="assets/hero.webp" width="100%" alt="Yuyuan Han. General-purpose models for physical measurement, starting with light. Computational imaging and physical AI. PhD student, Xi'an Jiaotong University. Beside the text, a machine eye: camera iris blades around a glowing amber lens."></picture></a>
 
-I model the instrument so that its patterns and noise are not mistaken for the scene, and train networks to read the scene, with or without an image.
+Today's general-purpose models learn mostly from text and images. I develop models that learn from physical measurements: signals shaped by an instrument, buried in noise and governed by known physics.
 
-**Now** · 3D brain imaging with time-domain diffuse optical tomography; single-pixel sensing that adapts to its own noise, tested on an optical bench.<br>
-**Long term** · Help robots interpret the physical world from raw measurements and physical models.
+**Now** · General-purpose models for physical measurement; 3D brain imaging with time-domain diffuse optical tomography.<br>
+**Long term** · Help robots perceive the physical world using raw measurements and physical models, not only camera images.
 
 [Website](https://hanyuyuan6.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=-cRrxLRR3vgC&hl=en) · [ORCID](https://orcid.org/0009-0005-7643-6331) · [LinkedIn](https://www.linkedin.com/in/hanyuyuan6/) · [Email](mailto:hanyuyuan6@gmail.com)
 
@@ -29,4 +29,4 @@ I model the instrument so that its patterns and noise are not mistaken for the s
 
 I welcome research collaborations and internships that combine measurements and physical models to help machines learn and reason reliably, with applications in scientific discovery and embodied systems.
 
-<sub>The brain is a simulation of light in a public head model; the curves, bars and ring come from the papers’ data and algorithms. [How the visuals were made](VISUALS.md)</sub>
+<sub>The curves, bars and ring on the cards come from the papers’ data and algorithms. [How the visuals were made](VISUALS.md)</sub>
