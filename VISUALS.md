@@ -4,7 +4,7 @@
 
 **Banner.** A Monte Carlo simulation with [MCX](https://mcx.space) of one billion photons entering the left side of the head of the Colin 27 atlas, with the tissue properties of the [MCX Colin27 example](https://github.com/fangq/mcx/blob/master/pmcx/examples/demo_colin27_atlas.py). Gold is the light that reaches the cortex during the first 2.1 ns, on a logarithmic scale normalized at each instant; the clock stops there while the picture fades back to the start. Rendered in Blender Cycles.
 
-**Project cards.** One animation, shared by the four cards. Fifty-five beads gather into a Mackay icosahedron, turn, and drift apart again. Fifty-five is one of the magic numbers at which free xenon clusters are especially stable ([Echt, Sattler and Recknagel, 1981](https://doi.org/10.1103/PhysRevLett.47.1121)). A damped spring draws each bead to its place, and beads that touch push each other apart. Ray-traced in Blender Cycles.
+**Project cards.** One animation, shared by the four cards: an illustration of a proton collision. The three gold sprays are jets, each started by a quark or a gluon. The purple tracks are softer charged particles; they curl in a magnetic field and wind tighter as they lose energy. Dots mark where a track crosses a layer of the detector. The way everything flies out and returns is staged for the loop.
 
 Readers who ask their system for reduced motion see still images.
 
