@@ -29,4 +29,4 @@ Today's general-purpose models learn mostly from text and images. I develop mode
 
 I welcome research collaborations and internships that combine measurements and physical models to help machines learn and reason reliably, with applications in scientific discovery and embodied systems.
 
-<sub>The curves, bars and ring on the cards come from the papers’ data and algorithms. [How the visuals were made](VISUALS.md)</sub>
+<sub>[How the visuals were made](VISUALS.md)</sub>

@@ -4,12 +4,6 @@
 
 **Banner.** An illustration of a machine eye: iris blades around a glowing lens.
 
-**STSF-TPLS.** Foreground mIoU on MNIST as the measurement SNR falls from 40 to 10 dB: the values of Fig. 2(b) in [arXiv:2607.22077v3](https://arxiv.org/abs/2607.22077v3), interpolated between the four measured points. Gold is direct inference from the measurements; purple reconstructs an image first.
+**Project cards.** One animation, shared by the four cards. Fifty-five beads gather into a Mackay icosahedron, turn, and drift apart again. Fifty-five is one of the magic numbers at which free xenon clusters are especially stable ([Echt, Sattler and Recknagel, 1981](https://doi.org/10.1103/PhysRevLett.47.1121)). A damped spring draws each bead to its place, and beads that touch push each other apart. Ray-traced in Blender Cycles.
 
-**remote-gpu-trainer.** A schematic of one campaign: rehearse, run in parallel, keep the results, power off.
-
-**SHSI.** A 40×40 bar target measured with the random block Hadamard patterns of the [repository](https://github.com/Hanyuyuan6/SHSI) at 20 dB SNR. One pattern in 32 is shown.
-
-**LDGI.** A 48×48 ring recovered by the loop differential algorithm of the [repository](https://github.com/Hanyuyuan6/LDGI) from 60,000 simulated line patterns.
-
-The cards are rendered in Blender. Readers who ask their system for reduced motion see still images.
+Readers who ask their system for reduced motion see still images.
